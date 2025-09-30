@@ -1,0 +1,25 @@
+{
+  "name": "packages",
+  "version": "1.0.0",
+  "description": "Learning Different Package of Node JS",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start":"node index"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cvm1912/Node-Packages.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/cvm1912/Node-Packages/issues"
+  },
+  "homepage": "https://github.com/cvm1912/Node-Packages#readme",
+  "dependencies": {
+    "http": "^0.0.1-security"
+  }
+}
